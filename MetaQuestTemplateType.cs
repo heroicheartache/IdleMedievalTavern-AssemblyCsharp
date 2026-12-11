@@ -1,0 +1,19 @@
+public enum MetaQuestTemplateType
+{
+	BodyGuard,
+	BringThing,
+	Courier,
+	DefCaravan,
+	Diversion,
+	FightAnimal,
+	FightMonster,
+	FightRobber,
+	FindMonster,
+	FindPeople,
+	FindThing,
+	LeadCaravan,
+	LeadPeople,
+	ScarePeople,
+	Scaut,
+	StoleThing
+}
